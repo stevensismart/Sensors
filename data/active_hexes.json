@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "https://api-iot.heliumtools.org/v1/gateways/hex",
-    "retrieved_utc": "2026-12-15T06:50:06.607016+00:00",
+    "retrieved_utc": "2026-12-16T04:26:12.213708+00:00",
     "complete": true,
     "spatial_filter": "h3_polygon_intersects_municipality",
     "h3_resolution": 8,
@@ -387,8 +387,8 @@
     },
     {
       "h3": "882a100937fffff",
-      "count": 0,
-      "active_count": 0,
+      "count": 1,
+      "active_count": 1,
       "registered_count": 6,
       "municipalities": [
         "Carlstadt",
@@ -1692,8 +1692,8 @@
     },
     {
       "h3": "882a1056e3fffff",
-      "count": 2,
-      "active_count": 2,
+      "count": 1,
+      "active_count": 1,
       "registered_count": 3,
       "municipalities": [
         "Emerson",
