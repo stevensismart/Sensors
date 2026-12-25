@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "https://api-iot.heliumtools.org/v1/gateways/hex",
-    "retrieved_utc": "2026-12-24T16:39:20.181255+00:00",
+    "retrieved_utc": "2026-12-25T16:42:41.475931+00:00",
     "complete": true,
     "spatial_filter": "h3_polygon_intersects_municipality",
     "h3_resolution": 8,
@@ -32,7 +32,7 @@
     ],
     "meaning": "Third-party reported gateway activity; not measured RF coverage",
     "total_unique_gateways": 776,
-    "total_unique_active_gateways": 86
+    "total_unique_active_gateways": 87
   },
   "cells": [
     {
@@ -1425,8 +1425,8 @@
     },
     {
       "h3": "882a105661fffff",
-      "count": 0,
-      "active_count": 0,
+      "count": 1,
+      "active_count": 1,
       "registered_count": 3,
       "municipalities": [
         "Park Ridge",
@@ -1484,8 +1484,8 @@
     },
     {
       "h3": "882a105683fffff",
-      "count": 2,
-      "active_count": 2,
+      "count": 1,
+      "active_count": 1,
       "registered_count": 2,
       "municipalities": [
         "Oradell"
@@ -1692,8 +1692,8 @@
     },
     {
       "h3": "882a1056e3fffff",
-      "count": 1,
-      "active_count": 1,
+      "count": 2,
+      "active_count": 2,
       "registered_count": 3,
       "municipalities": [
         "Emerson",
